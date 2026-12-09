@@ -201,6 +201,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Escape from Tarkov · Updated 2026-12-08 · Shared under the MIT License*
+*Escape from Tarkov · Updated 2026-12-09 · Shared under the MIT License*
 
-<!-- rev 2026-12-08 -->
+<!-- rev 2026-12-09 -->
